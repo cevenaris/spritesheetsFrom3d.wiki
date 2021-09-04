@@ -1,9 +1,9 @@
-**Welcome to the SpritesheetsFrom3D Wiki.** Here you can find usage instructions, notes about the code, and more.
+**Welcome to the SpritesheetsFrom3D Wiki.** Here you can find usage instructions, the project timeline, and more.
 
-## Getting started
-
-## Code notes
+## Usage
 
 ## Project timeline
+
+## Notes
 
 ## Misc
